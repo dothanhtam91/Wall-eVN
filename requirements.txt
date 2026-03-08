@@ -1,0 +1,21 @@
+# EEG streaming and processing (pylsl required; muselsl optional, install separately if pip install fails)
+pylsl>=1.16.0
+
+# EEG model training
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+# muselsl>=2.0.0  # Uncomment after: xcode-select --install  (Mac)
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Vision
+opencv-python>=4.8.0
+
+# Robot control (xArm SDK - vendor-specific)
+# xarm-python-sdk  # Uncomment when xArm hardware available
+
+# Web backend
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
